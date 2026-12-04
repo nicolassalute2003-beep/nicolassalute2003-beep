@@ -53,6 +53,7 @@ Estou aberto a vagas e projetos freela.
 ### 📫 Contato
 
 <p>
+  <a href="https://www.linkedin.com/in/nicolas-salute33456/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=E63946" alt="LinkedIn" /></a>
   <a href="mailto:nicolas.salute2003@gmail.com"><img src="https://img.shields.io/badge/E--mail-161B22?style=for-the-badge&logo=gmail&logoColor=E63946" alt="E-mail" /></a>
   <a href="https://nicolassalute2003-beep.github.io/browniez"><img src="https://img.shields.io/badge/Portf%C3%B3lio-161B22?style=for-the-badge&logo=googlechrome&logoColor=E63946" alt="Portfólio" /></a>
 </p>
