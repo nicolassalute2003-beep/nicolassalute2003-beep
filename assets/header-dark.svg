@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Nicolas Salute, front-end mobile na Ezgent</title>
+  <desc id="desc">Um trecho de código React Native monta, linha por linha, a tela de perfil do Nicolas num celular ao lado: avatar, nome, cargo, as tags React Native e TypeScript e o botão Ver projetos.</desc>
+  <style>
+    .code { font: 17px 'Cascadia Code', 'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace; white-space: pre; }
+    .tab  { font: 14px 'Cascadia Code', 'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace; fill: #8B93A7; }
+    .k { fill: #8B93A7; } .n { fill: #E8EBF5; } .t { fill: #8D9BFF; }
+    .a { fill: #A9B0C2; } .s { fill: #FFC93C; } .p { fill: #6C7389; }
+    .ui { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+
+    .r { animation-duration: .45s; animation-timing-function: cubic-bezier(.2,.7,.2,1); animation-fill-mode: both; }
+    .c { animation-name: digita; }
+    .u { animation-name: aparece; }
+    .liga { animation-name: acende; animation-duration: .6s; }
+    .d1 { animation-delay: .25s; } .d2 { animation-delay: .55s; } .d3 { animation-delay: .85s; }
+    .d4 { animation-delay: 1.15s; } .d5 { animation-delay: 1.45s; } .d6 { animation-delay: 1.75s; }
+    .d7 { animation-delay: 2.05s; } .d8 { animation-delay: 2.35s; } .d9 { animation-delay: 2.55s; }
+    .cursor { fill: #8D9BFF; animation: pisca 1.1s steps(1) 2.9s infinite both; }
+
+    @keyframes digita  { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+    @keyframes aparece { from { opacity: 0; transform: translateY(8px); }  to { opacity: 1; transform: none; } }
+    @keyframes acende  { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes pisca   { 0% { opacity: 0; } 50% { opacity: 1; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .r, .cursor { animation: none; }
+    }
+  </style>
+
+  <!-- Arquivo aberto -->
+  <text class="tab" x="24" y="59" textLength="146" lengthAdjust="spacingAndGlyphs">NicolasScreen.tsx</text>
+  <rect x="24" y="72" width="610" height="1" fill="#2A2F3E"/>
+  <rect x="24" y="71" width="146" height="2" fill="#8D9BFF"/>
+
+  <!-- Código: cada linha aparece e desenha a parte correspondente da tela -->
+  <text class="code r c d1" x="24" y="113" textLength="367.2" lengthAdjust="spacing" xml:space="preserve"><tspan class="k">export</tspan> <tspan class="k">const</tspan> <tspan class="n">NicolasScreen</tspan><tspan class="p"> = () </tspan><tspan class="k">=&gt;</tspan><tspan class="p"> (</tspan></text>
+  <text class="code r c d2" x="24" y="143" textLength="265.2" lengthAdjust="spacing" xml:space="preserve">  <tspan class="p">&lt;</tspan><tspan class="t">Screen</tspan> <tspan class="a">preset</tspan><tspan class="p">=</tspan><tspan class="s">"scroll"</tspan><tspan class="p">&gt;</tspan></text>
+  <text class="code r c d3" x="24" y="173" textLength="285.6" lengthAdjust="spacing" xml:space="preserve">    <tspan class="p">&lt;</tspan><tspan class="t">Avatar</tspan> <tspan class="a">initials</tspan><tspan class="p">=</tspan><tspan class="s">"NS"</tspan> <tspan class="p">/&gt;</tspan></text>
+  <text class="code r c d4" x="24" y="203" textLength="520.2" lengthAdjust="spacing" xml:space="preserve">    <tspan class="p">&lt;</tspan><tspan class="t">Text</tspan> <tspan class="a">preset</tspan><tspan class="p">=</tspan><tspan class="s">"heading"</tspan> <tspan class="a">text</tspan><tspan class="p">=</tspan><tspan class="s">"Nicolas Salute"</tspan> <tspan class="p">/&gt;</tspan></text>
+  <text class="code r c d5" x="24" y="233" textLength="510.0" lengthAdjust="spacing" xml:space="preserve">    <tspan class="p">&lt;</tspan><tspan class="t">Text</tspan> <tspan class="a">preset</tspan><tspan class="p">=</tspan><tspan class="s">"subheading"</tspan> <tspan class="a">tx</tspan><tspan class="p">=</tspan><tspan class="s">"perfil:cargo"</tspan> <tspan class="p">/&gt;</tspan></text>
+  <text class="code r c d6" x="24" y="263" textLength="581.4" lengthAdjust="spacing" xml:space="preserve">    <tspan class="p">&lt;</tspan><tspan class="t">Tag</tspan> <tspan class="a">text</tspan><tspan class="p">=</tspan><tspan class="s">"React Native"</tspan> <tspan class="p">/&gt;</tspan> <tspan class="p">&lt;</tspan><tspan class="t">Tag</tspan> <tspan class="a">text</tspan><tspan class="p">=</tspan><tspan class="s">"TypeScript"</tspan> <tspan class="p">/&gt;</tspan></text>
+  <text class="code r c d7" x="24" y="293" textLength="550.8" lengthAdjust="spacing" xml:space="preserve">    <tspan class="p">&lt;</tspan><tspan class="t">Button</tspan> <tspan class="a">preset</tspan><tspan class="p">=</tspan><tspan class="s">"filled"</tspan> <tspan class="a">tx</tspan><tspan class="p">=</tspan><tspan class="s">"perfil:verProjetos"</tspan> <tspan class="p">/&gt;</tspan></text>
+  <text class="code r c d8" x="24" y="323" textLength="112.2" lengthAdjust="spacing" xml:space="preserve">  <tspan class="p">&lt;/</tspan><tspan class="t">Screen</tspan><tspan class="p">&gt;</tspan></text>
+  <text class="code r c d9" x="24" y="353" textLength="10.2" lengthAdjust="spacing" xml:space="preserve"><tspan class="p">)</tspan></text>
+  <rect class="cursor" x="37.2" y="338" width="9" height="20" rx="1"/>
+
+  <!-- Celular -->
+  <rect x="712" y="14" width="250" height="372" rx="44" fill="#151826" stroke="#2F3548" stroke-width="1.5"/>
+  <rect class="r liga d2" x="721" y="23" width="232" height="354" rx="36" fill="#2A3FF4"/>
+  <rect x="807" y="33" width="60" height="18" rx="9" fill="#151826"/>
+
+  <g class="r liga d2 ui" fill="#F5F6FF">
+    <text x="745" y="47" font-size="12.5" font-weight="600">9:41</text>
+    <rect x="889" y="44" width="3" height="4" rx="1"/>
+    <rect x="894" y="42" width="3" height="6" rx="1"/>
+    <rect x="899" y="40" width="3" height="8" rx="1"/>
+    <rect x="910" y="38.5" width="21" height="10" rx="3" fill="none" stroke="#F5F6FF" stroke-opacity=".8"/>
+    <rect x="912" y="40.5" width="14" height="6" rx="1.5"/>
+  </g>
+
+  <g class="r u d3 ui">
+    <circle cx="837" cy="118" r="38" fill="#FFC93C"/>
+    <text x="837" y="127" text-anchor="middle" font-size="26" font-weight="800" fill="#2A3FF4">NS</text>
+  </g>
+
+  <text class="r u d4 ui" x="837" y="196" text-anchor="middle" font-size="24" font-weight="700" fill="#F5F6FF">Nicolas Salute</text>
+  <text class="r u d5 ui" x="837" y="220" text-anchor="middle" font-size="13.5" fill="#F5F6FF" fill-opacity=".82">Front-end mobile na Ezgent</text>
+
+  <g class="r u d6 ui" font-size="12.5" fill="#F5F6FF" text-anchor="middle">
+    <rect x="740" y="244" width="100" height="26" rx="13" fill="none" stroke="#F5F6FF" stroke-opacity=".45"/>
+    <text x="790" y="261">React Native</text>
+    <rect x="848" y="244" width="86" height="26" rx="13" fill="none" stroke="#F5F6FF" stroke-opacity=".45"/>
+    <text x="891" y="261">TypeScript</text>
+  </g>
+
+  <g class="r u d7 ui">
+    <rect x="741" y="302" width="192" height="48" rx="14" fill="#FFC93C"/>
+    <text x="837" y="331" text-anchor="middle" font-size="15.5" font-weight="700" fill="#2A3FF4">Ver projetos</text>
+  </g>
+
+  <rect class="r liga d2" x="797" y="362" width="80" height="5" rx="2.5" fill="#F5F6FF" fill-opacity=".55"/>
+</svg>
