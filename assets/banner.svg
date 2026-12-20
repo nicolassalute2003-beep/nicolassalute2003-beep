@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-label="Nicolas Salute - front-end em formação">
+  <style>
+    .fundo { fill: #0d1117; stroke: #30363d; }
+    .sq {
+      fill: url(#corGrade);
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: onda 1.2s cubic-bezier(0.83, 0, 0.17, 1) infinite alternate;
+    }
+    .ola { font: 16px ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace; fill: #8b949e;
+      animation: subir 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0s backwards; }
+    .nome { font: 700 46px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #f0f6fc;
+      animation: subir 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.2s backwards; }
+    .linha { fill: url(#cor); transform-box: fill-box; transform-origin: left center;
+      animation: crescer 0.9s cubic-bezier(0.83, 0, 0.17, 1) 0.6s backwards; }
+    .frase { font: 18px ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace; fill: #c9d1d9;
+      animation: trocar 9s ease-in-out infinite backwards; }
+    .f1 { animation-delay: 1.2s; }
+    .f2 { animation-delay: 4.2s; opacity: 0; }
+    .f3 { animation-delay: 7.2s; opacity: 0; }
+    .seta { fill: #22d3ee; }
+    .cartao { animation: subir 0.8s cubic-bezier(0.22, 1, 0.36, 1) 1s backwards; }
+    .codigo { font: 13px ui-monospace, 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace; fill: #c9d1d9; }
+    .cursor { fill: #22d3ee; animation: piscar 1s steps(1, end) infinite; }
+
+    @keyframes onda {
+      from { transform: scale(1) rotate(0deg); opacity: 1; }
+      to   { transform: scale(0.3) rotate(180deg); opacity: 0.35; }
+    }
+    @keyframes subir {
+      from { opacity: 0; transform: translateY(14px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes crescer {
+      from { transform: scaleX(0); }
+      to   { transform: scaleX(1); }
+    }
+    @keyframes trocar {
+      0%   { opacity: 0; transform: translateY(8px); }
+      4%   { opacity: 1; transform: translateY(0); }
+      30%  { opacity: 1; transform: translateY(0); }
+      34%  { opacity: 0; transform: translateY(-8px); }
+      100% { opacity: 0; transform: translateY(-8px); }
+    }
+    @keyframes piscar {
+      50% { fill: transparent; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="cor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="corGrade" gradientUnits="userSpaceOnUse" x1="48" y1="39" x2="190" y2="181">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+
+  <rect class="fundo" x="0.5" y="0.5" width="879" height="219" rx="16"/>
+
+  <g>
+    <rect class="sq" x="48" y="39" width="22" height="22" rx="5" style="animation-delay:0.51s"/>
+    <rect class="sq" x="78" y="39" width="22" height="22" rx="5" style="animation-delay:0.4s"/>
+    <rect class="sq" x="108" y="39" width="22" height="22" rx="5" style="animation-delay:0.36s"/>
+    <rect class="sq" x="138" y="39" width="22" height="22" rx="5" style="animation-delay:0.4s"/>
+    <rect class="sq" x="168" y="39" width="22" height="22" rx="5" style="animation-delay:0.51s"/>
+    <rect class="sq" x="48" y="69" width="22" height="22" rx="5" style="animation-delay:0.4s"/>
+    <rect class="sq" x="78" y="69" width="22" height="22" rx="5" style="animation-delay:0.25s"/>
+    <rect class="sq" x="108" y="69" width="22" height="22" rx="5" style="animation-delay:0.18s"/>
+    <rect class="sq" x="138" y="69" width="22" height="22" rx="5" style="animation-delay:0.25s"/>
+    <rect class="sq" x="168" y="69" width="22" height="22" rx="5" style="animation-delay:0.4s"/>
+    <rect class="sq" x="48" y="99" width="22" height="22" rx="5" style="animation-delay:0.36s"/>
+    <rect class="sq" x="78" y="99" width="22" height="22" rx="5" style="animation-delay:0.18s"/>
+    <rect class="sq" x="108" y="99" width="22" height="22" rx="5" style="animation-delay:0.0s"/>
+    <rect class="sq" x="138" y="99" width="22" height="22" rx="5" style="animation-delay:0.18s"/>
+    <rect class="sq" x="168" y="99" width="22" height="22" rx="5" style="animation-delay:0.36s"/>
+    <rect class="sq" x="48" y="129" width="22" height="22" rx="5" style="animation-delay:0.4s"/>
+    <rect class="sq" x="78" y="129" width="22" height="22" rx="5" style="animation-delay:0.25s"/>
+    <rect class="sq" x="108" y="129" width="22" height="22" rx="5" style="animation-delay:0.18s"/>
+    <rect class="sq" x="138" y="129" width="22" height="22" rx="5" style="animation-delay:0.25s"/>
+    <rect class="sq" x="168" y="129" width="22" height="22" rx="5" style="animation-delay:0.4s"/>
+    <rect class="sq" x="48" y="159" width="22" height="22" rx="5" style="animation-delay:0.51s"/>
+    <rect class="sq" x="78" y="159" width="22" height="22" rx="5" style="animation-delay:0.4s"/>
+    <rect class="sq" x="108" y="159" width="22" height="22" rx="5" style="animation-delay:0.36s"/>
+    <rect class="sq" x="138" y="159" width="22" height="22" rx="5" style="animation-delay:0.4s"/>
+    <rect class="sq" x="168" y="159" width="22" height="22" rx="5" style="animation-delay:0.51s"/>
+  </g>
+
+  <text class="ola" x="250" y="72">Olá, eu sou</text>
+  <text class="nome" x="248" y="124">Nicolas Salute</text>
+  <rect class="linha" x="250" y="140" width="320" height="4" rx="2"/>
+
+  <text class="seta" x="250" y="182" font-family="monospace" font-size="18">&gt;</text>
+  <text class="frase f1" x="272" y="182">front-end em formação</text>
+  <text class="frase f2" x="272" y="182">JavaScript · React Native</text>
+  <text class="frase f3" x="272" y="182">marketing digital + IA</text>
+
+  <g class="cartao">
+    <rect x="600" y="48" width="260" height="124" rx="10" fill="#161b22" stroke="#30363d"/>
+    <circle cx="618" cy="66" r="5" fill="#ff5f57"/>
+    <circle cx="634" cy="66" r="5" fill="#febc2e"/>
+    <circle cx="650" cy="66" r="5" fill="#28c840"/>
+    <text class="codigo" x="618" y="102"><tspan fill="#ff7b72">for</tspan> (<tspan fill="#ff7b72">var</tspan> dia = <tspan fill="#79c0ff">1</tspan>; ; dia++) {</text>
+    <text class="codigo" x="636" y="126"><tspan fill="#d2a8ff">aprender</tspan>();</text>
+    <text class="codigo" x="618" y="150">}<tspan class="cursor"> _</tspan></text>
+  </g>
+</svg>

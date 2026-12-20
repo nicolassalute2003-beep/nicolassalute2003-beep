@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Código React Native que monta, linha por linha, a tela de perfil do Nicolas Salute num celular: front-end mobile na Ezgent, React Native e TypeScript" src="./assets/header-light.svg" width="100%">
-</picture>
+<img alt="Nicolas Salute: grade de quadrados em onda, nome, frases que se alternam e um cartão de código com um for em JavaScript" src="./assets/banner.svg" width="100%">
 
 ## Oi, eu sou o Nicolas
 
